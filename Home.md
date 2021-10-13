@@ -14,7 +14,7 @@ Rowan Tilroe
 ## Project Part 2 Deliverables
 
 * [Product Backlog](https://github.com/CMPUT301F21T36/OldHabitsDieHard/projects/1)
-* [Sprint Planning and Scrum Meeting Minutes](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
+* [Sprint Planning, Scrum Meetings and Reviews](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
 * [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
 * User Interface Mockup
 * Storyboard Sequences
