@@ -14,7 +14,7 @@ Rowan Tilroe
 ## Project Part 2 Deliverables
 
 * Product Backlog
-* Sprint Planning and Scrum Meeting Minutes
+* [Sprint Planning and Scrum Meeting Minutes](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
 * Work Distribution
 * User Interface Mockup
 * Storyboard Sequences
