@@ -38,35 +38,26 @@ As a doer, I want to view a given habit and its details.
 
 [US 02.02.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/12)As a doer, I want a habit event to have an optional comment of up to 20 characters.
 
-US 02.03.01
-As a doer, I want a habit event to have an optional photograph to record what happened.
+[US 02.03.02](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/14)As a doer, I want a habit event to have an optional photograph to record what happened.
 
-US 02.04.01
-As a doer, I want to view a given habit event and all its available details.
+[US 02.04.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/15)As a doer, I want to view a given habit event and all its available details.
 
-US 02.05.01
-As a doer, I want to edit the details of a habit event of mine.
+[US 02.05.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/16)As a doer, I want to edit the details of a habit event of mine.
 
-US 02.06.01
-As a doer, I want to delete a habit event of mine.
+[US 02.06.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/17)As a doer, I want to delete a habit event of mine.
 
 **Profile**
 
-US 03.01.01
-As a doer, I want to be uniquely identifiable in the system.
+[US 03.01.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/18)As a doer, I want to be uniquely identifiable in the system.
 
 **Habit Following and Sharing**
 
-US 05.01.01
-As a doer, I want to ask another doer to follow all their habits.
+[US 05.01.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/19)As a doer, I want to ask another doer to follow all their habits.
 
-US 05.02.01
-As a doer, I want to grant or deny another doer permission to follow all my habits.
+[US 05.02.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/20)As a doer, I want to grant or deny another doer permission to follow all my habits.
 
-US 05.03.01
-As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
+[US 05.03.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/21)As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
 
 **Geolocation and Maps**
 
-US 06.01.01
-As a doer, I want to a habit event to have an optional location to record where it happened.
+[US 06.01.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/22)As a doer, I want to a habit event to have an optional location to record where it happened.
