@@ -13,6 +13,9 @@ Rowan Tilroe
 
 ## Project Part 2 Deliverables
 
+* Product Backlog
+* Sprint Planning and Scrum Meeting Minutes
+* Work Distribution
 * User Interface Mockup
 * Storyboard Sequences
 * Object Oriented Analysis
