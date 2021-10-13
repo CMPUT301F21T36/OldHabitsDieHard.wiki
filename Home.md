@@ -15,7 +15,7 @@ Rowan Tilroe
 
 * Product Backlog
 * [Sprint Planning and Scrum Meeting Minutes](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
-* Work Distribution
+* [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
 * User Interface Mockup
 * Storyboard Sequences
 * Object Oriented Analysis
