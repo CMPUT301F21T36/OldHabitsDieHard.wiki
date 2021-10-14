@@ -16,3 +16,6 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 * Storyboard Sequences
 * Object Oriented Analysis
 
+## Github Information
+* [Issue Tutorial](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/GitHub-Issues-Tutorial)
+
