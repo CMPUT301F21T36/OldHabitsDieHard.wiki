@@ -9,6 +9,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 ## Project Part 2 Deliverables
 
 * [Product Backlog](https://github.com/CMPUT301F21T36/OldHabitsDieHard/projects/1)
+* [Product Backlog Information](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Product-Backlog-Information)
 * [Sprint Planning, Scrum Meetings and Reviews](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
 * [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
 * User Interface Mockup
