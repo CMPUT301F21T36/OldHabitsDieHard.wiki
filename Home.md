@@ -2,12 +2,7 @@
 
 ## Team Members
 
-* Paige Lekach
-* Claire Martin
-* Gurbani Baweja
-* Chanpreet Singh
-* Filippo Ciandy
-* Rowan Tilroe
+Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Rowan Tilroe
 
 * [Project Problem Description](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Project-Problem-Description)
 
