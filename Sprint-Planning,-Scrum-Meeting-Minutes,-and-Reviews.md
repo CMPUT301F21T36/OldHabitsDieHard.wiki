@@ -1,5 +1,6 @@
 ## Sprint Meeting Plan
 
+Scrum meetings: Wednesdays during lab (after lab demo) and !!INSERT SECOND MEETING DAT!!
 
 ## Meeting Minutes Format
 Date
@@ -16,5 +17,5 @@ Notes or Comments
 ### [Thursday, October 7th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Thursday,-October-7th,-2021)
 Project part 2 planning and brainstorming
 
-### Wednesday, October 13th, 2021
+### [Wednesday, October 13th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-October-13th,-2021)
 Updating team on progress for each individuals part
