@@ -1,0 +1,3 @@
+In our product backlog, we created two milestones: Project Part 3, and Project Part 4. We added issues to these milestones according to when we want to finish them. All user stories that we are planning to complete by the half-way point will be in the Project Part 3 Milestone.
+
+For story points, we used a system in which 1 point represents 1 day of work. This doesn't mean working the entire day, but is takes into account our schedules and other classes. This is an estimate of how many days an issue will take if one were to work on it for a few hours each day between their other classes and assignments.
