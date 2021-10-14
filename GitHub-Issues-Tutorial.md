@@ -30,4 +30,10 @@ On the sidebar of an issue, you will see several pieces of information that we w
 * P2 Medium: This is a medium risk issue
 * P3 Low: This is a low risk issue
 
+These are the main ones we will be using as well as probably bug and documentation, which are self-explanatory. There are many other labels and you can view them in the 'Labels' section of any issue.
 
+**Projects:** The project this issue is a part of (we only have one project)
+
+**Milestone:** Describes when we want to close this issue (either Project Part 3 or 4). This is subject to change based on changing requirements.
+
+**Linked Pull Requests:** When you work on an issue, you will make a branch with the name of that issue. When you are finished, you can make a pull request on that branch. Then, you can link your pull request to the issue. That way, when the pull request is accepted and merged, the issue will be updated accordingly. This helps us keep track of who is working on which issue, and how much work still needs to be done.
