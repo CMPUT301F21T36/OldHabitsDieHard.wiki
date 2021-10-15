@@ -1,6 +1,6 @@
 ## Sprint Meeting Plan
 
-Scrum meetings: Wednesdays during lab (after lab demo) and !!INSERT SECOND MEETING DAT!!
+Scrum meetings: Wednesdays during lab (after lab demo) and on the weekends to check-in outside the weekdays
 
 ## Meeting Minutes Format
 Date
