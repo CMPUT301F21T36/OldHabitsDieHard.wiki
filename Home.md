@@ -14,7 +14,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 * [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
 * User Interface Mockup
 * Storyboard Sequences
-* Object Oriented Analysis
+* [Object Oriented Analysis](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/CRC.png)
 
 ## Github Information
 * [Issue Tutorial](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/GitHub-Issues-Tutorial)
