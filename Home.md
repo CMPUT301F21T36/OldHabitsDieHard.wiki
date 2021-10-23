@@ -15,6 +15,10 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 * [User Interface Mockup and Storyboard Sequence](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/StoryBoard.png.png)
 * [Object Oriented Analysis](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/CRC.png)
 
+## Project Part 3 Deliverables
+
+* 
+
 ## Github Information
 * [Issue Tutorial](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/GitHub-Issues-Tutorial)
 * [Branches and Pull Requests](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Branches-and-Pull-Requests)
