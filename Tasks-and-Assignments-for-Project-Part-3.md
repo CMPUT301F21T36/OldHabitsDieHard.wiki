@@ -1,16 +1,17 @@
- **CHANPREET/GURBANI**
+ **CLAIRE - Oct. 24**
 * US 01.01.01 Habit class
     * US 01.02.01 Days of week in Habit Class
-    * US 01.06.01 character limits on habit detials	
+    * US 01.06.01 character limits on habit details
+    * Adapter class
 
 ***
-**CHANPREET/GURBANI**
+**CLAIRE - Oct. 24**
 * US 01.08.01 Habit List 
     * HabitList Class
     * HabitList UI view
 
 ***
-**CLAIRE**
+**CHANPREET/GURBANI - Nov. 4**
 * US 01.03.01 view a habit and details 
 * US 01.04.01 edit a habit and details
 * US 01.05.01 delete a habit and details
@@ -25,41 +26,43 @@
         * delete habit, update list, go back to list view
 
 ***
-**CHANPREET/GURBANI**
+**PAIGE - Nov. 4**
 * US 01.07.01 Today view
     * UI for today view
     * Display only those habits that are scheduled today
 
 ***
-
+**FILIPPO - Oct. 25**
 * US 02.01.01 HabitEvent Class
     * US 02.02.01 optional comment + char limit
     * US 02.03.01 optional photo
+    * Adapter class
 
 ***
-
+**FILIPPO - Oct. 25**
 * HabitEventList
     * create Class
     * HabitEventList UI View
 
 ***
-**CLAIRE**
+**CHANPREET/GURBANI - Nov. 4**
 * Add HabitEvent
     * Fragment
     * Add button
     * Add a habitEvent and its details
 
 ***
-**PAIGE**
+**PAIGE - Nov. 4**
 * Navigation buttons
     * Create UI for these buttons
     * Figure out how to switch between pages using these
 
 ***
-
+**ROWAN - Nov. 4**
 * FireStore
     * Make Habits and HabitEvents save between runs
 
 ***
-
-* Adapter Classes
+**ROWAN - Nov. 4**
+* User Class
+    * Contains HabitList object and HabitEvents object
