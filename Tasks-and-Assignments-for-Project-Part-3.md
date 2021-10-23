@@ -46,10 +46,9 @@
 
 ***
 **CHANPREET/GURBANI - Nov. 4**
-* Add HabitEvent
+* US 02.04.01 View HabitEvent
     * Fragment
-    * Add button
-    * Add a habitEvent and its details
+    * View a habitevent and its details
 
 ***
 **PAIGE - Nov. 4**
