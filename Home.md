@@ -17,7 +17,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 
 ## Project Part 3 Deliverables
 
-* 
+* [Tasks and Assignments](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Tasks-and-Assignments-for-Project-Part-3)
 
 ## Github Information
 * [Issue Tutorial](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/GitHub-Issues-Tutorial)
