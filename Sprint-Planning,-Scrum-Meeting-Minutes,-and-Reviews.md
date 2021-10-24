@@ -19,3 +19,9 @@ Project part 2 planning and brainstorming
 
 ### [Wednesday, October 13th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-October-13th,-2021)
 Updating team on progress for each individuals part
+
+### [Wednesday, October 20th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-October-20th,-2021)
+Updating team and ta on project progress
+
+### [Saturday, October 23rd, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Saturday,-October-23rd,-2021)
+Weekend team scrum meeting
