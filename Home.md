@@ -17,6 +17,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 
 ## Project Part 3 Deliverables
 
+* [Product Backlog](https://github.com/CMPUT301F21T36/OldHabitsDieHard/projects/1)
 * [Tasks and Assignments](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Tasks-and-Assignments-for-Project-Part-3)
 * [Sprint Planning, Scrum Meetings and Reviews](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
 * [User Stories](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/User-Stories-to-Complete-for-Project-Part-3)
