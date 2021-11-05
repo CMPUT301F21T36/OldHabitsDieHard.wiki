@@ -42,10 +42,12 @@
 * Created intent tests for Login, ProfileActivity, FollowingActivity, TodayActivity
 * Updated storyboard with implemented UI
 * Updated documentation and github wiki
+* Approved pull requests of other members
+* Updated product backlog
 
 ### Claire Martin
-* Habit class creation and unit testing
-* Updated documentation and github wiki
+* Habit class creation/updates and unit testing
+* Updated documentation/comments and github wiki
 * Created issues and stories as the requirements changed
 * Organized product backlog
 * Created HabitAdapter and TodayAdapter classes
@@ -54,7 +56,9 @@
 * Completed habitevent fragment to include add functionality and add button
 * Improved design and usability of habit and habitevent fragments
 * Went through initial habit fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
-* Went through initial habitevent fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
+* Went through initial habitevent fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits events are actually added and deleted and made sure the fragment actually worked
+* Approved pull requests of other members
+* Improved OO design so that when a habit is deleted all of its habit events are also deleted
 
 ### Gurbani Baweja
 * Started the habitevent fragment
@@ -68,12 +72,15 @@
 * Created HabitEvent Class and unit tests
 * Created HabitListActivity class
 * Intent testing for HabitListActivity and HabitEventActivity
+* Approved pull requests of other members
+* Error checking our UI and app design
 
 ### Rowan Tilroe
 * Worked on UML
 * Firestore setup
 * Firestore connectivity
-* Create function to delete user from Firesbase
+* Create function to delete user from Firestore
 * Created User class and unit tests
 * Created Login activity
 * Bug fixes for app integration
+* Approved pull requests of other members
