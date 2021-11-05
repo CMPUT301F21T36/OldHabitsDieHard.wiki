@@ -44,12 +44,15 @@
 * Updated documentation and github wiki
 
 ### Claire Martin
-* Habit testing
+* Habit class creation and unit testing
 * Updated documentation and github wiki
 * Created issues and stories as the requirements changed
-* Created HabitList Class
-* Created HabitAdapter Class
+* Organized product backlog
+* Created HabitAdapter and TodayAdapter classes
+* Created HabitListActivity class
 * Added HabitEvent list to Habit class
+* Completed habitevent fragment to include add functionality and add button
+* Improved design and usability of habit and habitevent fragments
 * Went through initial habit fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
 * Went through initial habitevent fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
 
@@ -62,7 +65,8 @@
 ### Filippo Ciandy
 * Worked on UML
 * Created HabitEventAdapter Class
-* Created HabitEventList Class
+* Created HabitEvent Class and unit tests
+* Created HabitListActivity class
 * Intent testing for HabitListActivity and HabitEventActivity
 
 ### Rowan Tilroe
@@ -70,4 +74,6 @@
 * Firestore setup
 * Firestore connectivity
 * Create function to delete user from Firesbase
-* Created User class and tests
+* Created User class and unit tests
+* Created Login activity
+* Bug fixes for app integration
