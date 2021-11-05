@@ -30,3 +30,17 @@
 * Contributed in the brainstorming of the UI design and app functionality
 * Contributed to the creation of CRC cards
 
+
+## Project Part 3
+
+### Paige Lekach
+
+### Claire Martin
+
+### Gurbani Baweja
+
+### Chanpreet Singh
+
+### Filippo Ciandy
+
+### Rowan Tilroe
