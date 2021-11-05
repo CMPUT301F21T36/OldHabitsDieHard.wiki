@@ -10,7 +10,6 @@ The following is a list of User Stories we will complete for Project Part 3:
 * [US 01.08.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/10)
 * [US 02.01.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/13)
 * [US 02.02.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/12)
-* [US 02.03.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/14)
 * [US 02.04.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/15)
 * [US 03.01.01](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/18)
 
