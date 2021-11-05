@@ -34,13 +34,40 @@
 ## Project Part 3
 
 ### Paige Lekach
+* Designed cohesive styling and UI for the app
+* Re-did all styling for all activities to create dynamic styling
+* Created TodayActivity, ProfileActivity, FollowingActivity
+* Implemented Navigation bar
+* Generated icons for navigation buttons
+* Created intent tests for Login, ProfileActivity, FollowingActivity, TodayActivity
+* Updated storyboard with implemented UI
+* Updated documentation and github wiki
 
 ### Claire Martin
+* Habit testing
+* Updated documentation and github wiki
+* Created issues and stories as the requirements changed
+* Created HabitList Class
+* Created HabitAdapter Class
+* Added HabitEvent list to Habit class
+* Went through initial habit fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
+* Went through initial habitevent fragment code and fixed bugs that were not solved, refactored code to make sense with our design, added firestore connectivity so habits are actually added and deleted and made sure the fragment actually worked
 
 ### Gurbani Baweja
+* Started the habitevent fragment
 
 ### Chanpreet Singh
+* Started the habit fragment
 
 ### Filippo Ciandy
+* Worked on UML
+* Created HabitEventAdapter Class
+* Created HabitEventList Class
+* Intent testing for HabitListActivity and HabitEventActivity
 
 ### Rowan Tilroe
+* Worked on UML
+* Firestore setup
+* Firestore connectivity
+* Create function to delete user from Firesbase
+* Created User class and tests
