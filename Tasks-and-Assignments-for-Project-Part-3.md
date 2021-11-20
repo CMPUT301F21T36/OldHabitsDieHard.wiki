@@ -1,4 +1,6 @@
- **CLAIRE - Oct. 24**
+This lists the tasks that were assigned to each group member. The list of tasks that were actually completed by each member can be found in the [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution-for-Project-Part-3) page. 
+
+**CLAIRE - Oct. 24**
 * US 01.01.01 Habit class
     * US 01.02.01 Days of week in Habit Class
     * US 01.06.01 character limits on habit details
