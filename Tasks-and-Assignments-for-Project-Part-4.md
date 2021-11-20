@@ -1,4 +1,4 @@
-This represents what each member was assigned to do. Information about what each member actually completed is in the 'Work Distribution' page.
+This represents what each member was assigned to do. Information about what each member actually completed is in the [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution-for-Project-Part-3) page.
 
 **FILIPPO:**
 * [US 01.09.01 - Backend](https://github.com/CMPUT301F21T36/OldHabitsDieHard/issues/78) - Habit progress indicator
