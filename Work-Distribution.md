@@ -62,6 +62,7 @@
 
 ### Gurbani Baweja
 * Started the habitevent fragment
+* Implemented the view option for the habitevent fragment based on the milestone for Part3, faced a bug with the date API which was fixed by Claire and additional functionalities were implemented by Claire.  
 
 ### Chanpreet Singh
 * Started the habit fragment
@@ -122,6 +123,9 @@
 * Organized Github issues and project backlog
 
 ### Gurbani Baweja
+* Created intent tests for the final app. The four test classes that were updated are - HabitListActivityTest, HabitEventListActivityTest, ProfileActivityTest and TodayActivityTest. The five new test classes created were - CreateAccountTest, EditProfileActivityTest, FollowerActivityTest, FollowingActivityTest and LoginActivityTest. A total of 27 test cases were generated for the intent testing of the entire app. 
+* Wrote additional Junit tests for the HabitEventTest for the updated image and location functionality.   
+* Error checking + bug finding
 
 ### Chanpreet Singh
 * Added input rules for habit title add and edit fragments. Added rules on the login page to ensure that username is min 4 character long and password is 8 characters long, with an upper, lower, digit and character. In habit event, the comment was made mandatory. 
