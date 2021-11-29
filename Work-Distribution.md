@@ -84,3 +84,28 @@
 * Created Login activity
 * Bug fixes for app integration
 * Approved pull requests of other members
+
+## Project Part 4
+
+### Paige Lekach
+* Created the CreateAccount activity separate from login page
+* Updated the login page
+* Created a UI plan for the profile activity
+* Created a UI plan for the search activity
+* Implemented the profile page
+* Implemented the search page
+* Implemented the UI functionality of following, followers, and followerRequests
+* implemented the display of list of followers and who user is following
+* Made the users clickable to display public data
+* Implemented the search bar to search users in firestore database
+* Implemented search result UI to display info if the user exists
+* Generated a logo for the app on the login page
+### Claire Martin
+
+### Gurbani Baweja
+
+### Chanpreet Singh
+
+### Filippo Ciandy
+
+### Rowan Tilroe
