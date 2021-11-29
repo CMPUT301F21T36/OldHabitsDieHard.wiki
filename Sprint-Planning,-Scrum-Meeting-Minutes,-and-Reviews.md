@@ -34,3 +34,10 @@ Weekend team scrum meeting
 
 ### [Wednesday, November 3rd, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-November-3rd,-2021)
 Updating team and ta on project process
+
+### [Wednesday, November 17th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-November-17th,-2021)
+Updating team and ta on project process and small demo
+
+### [Wednesday, November 24th, 2021](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Wednesday,-November-24th,-2021)
+Updating team and ta on project process
+
