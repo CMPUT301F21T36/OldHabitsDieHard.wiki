@@ -86,6 +86,7 @@
 * Approved pull requests of other members
 
 ## Project Part 4
+### Each group member was asked to fill in the tasks they completed below:
 
 ### Paige Lekach
 * Created the CreateAccount activity separate from login page
