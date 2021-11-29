@@ -65,6 +65,7 @@
 
 ### Chanpreet Singh
 * Started the habit fragment
+* Implemented habit add, edit, view and delete on habit fragment, however, another team member made changes as they saw fit.
 
 ### Filippo Ciandy
 * Worked on UML
@@ -123,6 +124,9 @@
 ### Gurbani Baweja
 
 ### Chanpreet Singh
+* Added input rules for habit title add and edit fragments. Added rules on the login page to ensure that username is min 4 character long and password is 8 characters long, with an upper, lower, digit and character. In habit event, the comment was made mandatory. 
+* Implemented google sign-in/log out option, however, due to time constraints, other members were not able to incorporate the change due to other key pending requirement priorities, thus the google sign-in add-on was not merged and thus not reflected in the final app. 
+*updated story board. 
 
 ### Filippo Ciandy
 * Implemented drag and drop reorder habit list.
