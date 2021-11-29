@@ -100,6 +100,9 @@
 * Implemented the search bar to search users in firestore database
 * Implemented search result UI to display info if the user exists
 * Generated a logo for the app on the login page
+* Approved GitHub pull requests and submitted my own pull requests
+* Updated backlog stories and issues
+* Updated GutHub wiki
 
 ### Claire Martin
 * Completed HabitEventFragment to have edit and delete functionality
