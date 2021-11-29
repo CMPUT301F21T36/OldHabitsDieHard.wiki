@@ -110,4 +110,5 @@
 * Implemented drag and drop reorder habit list.
 * Implemented habit progress indicator (backend).
 * Changed habit adapter to recycler list.
+* Created test for followscore method. 
 ### Rowan Tilroe
