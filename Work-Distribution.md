@@ -100,7 +100,21 @@
 * Implemented the search bar to search users in firestore database
 * Implemented search result UI to display info if the user exists
 * Generated a logo for the app on the login page
+
 ### Claire Martin
+* Completed HabitEventFragment to have edit and delete functionality
+* Implemented functionality to add a photo to a HabitEvent either by uploading or taking it with the camera
+* Implemented functionality to add a location to a HabitEvent using Google Maps
+* Implemented location permissions so that the app can ask the user for permission
+* Used firebase storage to store images, using references to get them in the user database
+* Created MyMapView class to adapt MapView for use within scrolling fragment interface
+* Completed extensive javadoc comments and documentation, as well as updating the code to be in line with Java guidelines
+* Created FollowingHabitFragment to display the details of a habit when a user clicks on the habit list of another user that they follow
+* Updated HabitEvent class to have basic data types in order to work with Firestore and to use image references instead of images themselves
+* Added/updated functions to HabitEvent class to get images, locations, and whether the location is saved or not
+* Fixed bugs in code when needed
+* Approved pull requests of other group members
+* Organized Github issues and project backlog
 
 ### Gurbani Baweja
 
@@ -111,6 +125,7 @@
 * Implemented habit progress indicator (backend).
 * Changed habit adapter to recycler list.
 * Created test for followscore method. 
+
 ### Rowan Tilroe
 * Implemented FollowRequest Class
 * Implemented FollowRequests API
