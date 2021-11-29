@@ -32,7 +32,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 * [Product Backlog Information](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Product-Backlog-Information)
 * [Sprint Planning, Scrum Meetings and Reviews](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Sprint-Planning,-Scrum-Meeting-Minutes,-and-Reviews)
 * [Tasks and Assignments](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Tasks-and-Assignments-for-Project-Part-4)
-* User Interface Mockup and Storyboard Sequence
+* ![User Interface Mockup and Storyboard Sequence](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/storyboard_4.png)
 * [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
 * [Object Oriented Analysis](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/301UML_Part4.pdf)
 
