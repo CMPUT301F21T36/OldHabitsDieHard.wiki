@@ -34,7 +34,7 @@ Paige Lekach, Claire Martin, Gurbani Baweja, Chanpreet Singh, Filippo Ciandy, Ro
 * [Tasks and Assignments](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Tasks-and-Assignments-for-Project-Part-4)
 * User Interface Mockup and Storyboard Sequence
 * [Work Distribution](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/Work-Distribution)
-* Object Oriented Analysis
+* [Object Oriented Analysis](https://github.com/CMPUT301F21T36/OldHabitsDieHard/blob/main/doc/301UML_Part4.pdf)
 
 ## Github Information
 * [Issue Tutorial](https://github.com/CMPUT301F21T36/OldHabitsDieHard/wiki/GitHub-Issues-Tutorial)
