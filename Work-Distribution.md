@@ -104,7 +104,7 @@
 * Generated a logo for the app on the login page
 * Approved GitHub pull requests and submitted my own pull requests
 * Updated backlog stories and issues
-* Updated GutHub wiki
+* Updated GitHub wiki
 
 ### Claire Martin
 * Completed HabitEventFragment to have edit and delete functionality
@@ -133,6 +133,8 @@
 * Implemented habit progress indicator (backend).
 * Changed habit adapter to recycler list.
 * Created test for followscore method. 
+* Approved pull requests
+* Error checking + bug finding
 
 ### Rowan Tilroe
 * Implemented FollowRequest Class
