@@ -112,3 +112,12 @@
 * Changed habit adapter to recycler list.
 * Created test for followscore method. 
 ### Rowan Tilroe
+* Implemented FollowRequest Class
+* Implemented FollowRequests API
+* Implemented FollowRequestAdapter, containing buttons that invoke follow request handling
+* Updated User class to support followers, following, and follow requests
+* Updated User & Habit test cases
+* Added indicator functionality for habit adaptors based on how well they are followed
+* Adaptor refactoring
+* Updated UML
+* Pull request approval + bug finding
