@@ -107,5 +107,6 @@
 ### Chanpreet Singh
 
 ### Filippo Ciandy
-
+* Implemented drag and drop reorder habit list.
+* Implemented habit progress indicator (backend).
 ### Rowan Tilroe
